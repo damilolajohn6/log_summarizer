@@ -1,0 +1,8 @@
+{"event": "register", "email": "alice@example.com"}
+{"event": "login_success", "email": "alice@example.com"}
+{"event": "login_failure", "email": "bob@example.com"}
+{"event": "login_failure", "email": "bob@example.com"}
+{"event": "login_failure", "email": "carol@example.com"}
+{"event": "register", "email": "dave@example.com"}
+{"event": "login_success", "email": "dave@example.com"}
+
